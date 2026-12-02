@@ -12,6 +12,126 @@
       "category": "crafterclient",
       "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/rainbow.png",
       "frameMs": 42
+    },
+    {
+      "id": "2025-home",
+      "name": "2025 Home",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/2025-home.png"
+    },
+    {
+      "id": "a-minecraft-movie-event",
+      "name": "A Minecraft Movie Event",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/a-minecraft-movie-event.png"
+    },
+    {
+      "id": "aurora-free",
+      "name": "Aurora",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/aurora-free.png"
+    },
+    {
+      "id": "common-grass",
+      "name": "Common Grass",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/common-grass.png"
+    },
+    {
+      "id": "copper-exclusive",
+      "name": "Copper",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/copper-exclusive.png"
+    },
+    {
+      "id": "creeper-anniversary",
+      "name": "Creeper Anniversary",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/creeper-anniversary.png"
+    },
+    {
+      "id": "crown-event",
+      "name": "Crown Event",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/crown-event.png"
+    },
+    {
+      "id": "green-event",
+      "name": "Green Event",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/green-event.png"
+    },
+    {
+      "id": "hero-red",
+      "name": "Hero Red",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/hero-red.png"
+    },
+    {
+      "id": "java-edition-free",
+      "name": "Java Edition",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/java-edition-free.png"
+    },
+    {
+      "id": "java-tiktok",
+      "name": "Java TikTok",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/java-tiktok.png"
+    },
+    {
+      "id": "menace-nether",
+      "name": "Menace Nether",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/menace-nether.png"
+    },
+    {
+      "id": "microsoft-migration",
+      "name": "Microsoft Migration",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/microsoft-migration.png"
+    },
+    {
+      "id": "minecraft-anniversary",
+      "name": "Minecraft Anniversary",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/minecraft-anniversary.png"
+    },
+    {
+      "id": "minecraft-creeper",
+      "name": "Minecraft Creeper",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/minecraft-creeper.png"
+    },
+    {
+      "id": "mojang-office",
+      "name": "Mojang Office",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/mojang-office.png"
+    },
+    {
+      "id": "pink-cherry-blossom",
+      "name": "Pink Cherry Blossom",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/pink-cherry-blossom.png"
+    },
+    {
+      "id": "snow-snow-man",
+      "name": "Snow Man",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/snow-snow-man.png"
+    },
+    {
+      "id": "tiktok-creeper",
+      "name": "TikTok Creeper",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/tiktok-creeper.png"
+    },
+    {
+      "id": "vanilla-cape-vanilla",
+      "name": "Vanilla",
+      "category": "minecraft",
+      "file": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/capes/vanilla-cape-vanilla.png"
     }
   ]
 }
