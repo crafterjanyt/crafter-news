@@ -8,3 +8,13 @@
     }
   ]
 }
+{
+  "news": [
+    {
+      "image": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/news_cosmetics.png",
+      "title": "New Cosmetics",
+      "text": "Make your Minecraft character unique! Discover custom capes and wings to personalize your look and stand out on every server.",
+      "date": "December 19, 2026"
+    }
+  ]
+}
