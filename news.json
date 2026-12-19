@@ -1,20 +1,16 @@
 {
   "news": [
     {
-      "image": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/news1.png",
-      "title": "Welcome to CrafterClient",
-      "text": "CrafterClient is a brand new Minecraft client focused on the best experience for users.",
-      "date": "November 21, 2026"
-    }
-  ]
-}
-{
-  "news": [
-    {
       "image": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/news/news_cosmetics.png",
       "title": "New Cosmetics",
       "text": "Make your Minecraft character unique! Discover custom capes and wings to personalize your look and stand out on every server.",
       "date": "December 19, 2026"
+    },
+    {
+      "image": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/news1.png",
+      "title": "Welcome to CrafterClient",
+      "text": "CrafterClient is a brand new Minecraft client focused on the best experience for users.",
+      "date": "November 21, 2026"
     }
   ]
 }
