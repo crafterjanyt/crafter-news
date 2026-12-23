@@ -16,7 +16,7 @@
 							"lerp_mode": "catmullrom"
 						},
 						"1.5": {
-							"post": [0, 0, 0],
+							"post": [0, -1, 0],
 							"lerp_mode": "catmullrom"
 						}
 					},
@@ -38,7 +38,7 @@
 							"lerp_mode": "catmullrom"
 						},
 						"1.5": {
-							"post": [0, 0, 0],
+							"post": [0, 1, 0],
 							"lerp_mode": "catmullrom"
 						}
 					},
