@@ -1,8 +1,8 @@
 {
   "wings": [
     {
-      "id": "engel-v1",
-      "name": "Engel V1",
+      "id": "bastighg-zickzack-v2-wings",
+      "name": "BastiGHG ZickZack V2 Wings",
       "category": "creators",
       "model": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/bastighg-zickzack-v2/bastighg-zickzack-v2-model.geo.json",
       "animation": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/bastighg-zickzack-v2/bastighg-zickzack-v2-animation.anim.json",
