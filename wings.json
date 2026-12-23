@@ -5,7 +5,8 @@
       "name": "Engel V1",
       "category": "creators",
       "model": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/engel.json",
-      "texture": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/engel.png"
+      "animation": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/bastighg-zickzack-v2/bastighg-zickzack-v2-animation.anim.json",
+      "texture": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/bastighg-zickzack-v2/bastighg-zickzack-v2-wings.webp"
     }
   ]
 }
