@@ -1,0 +1,11 @@
+{
+  "wings": [
+    {
+      "id": "engel-v1",
+      "name": "Engel V1",
+      "category": "creators",
+      "model": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/engel.json",
+      "texture": "https://raw.githubusercontent.com/crafterjanyt/crafter-news/main/wings/engel.png"
+    }
+  ]
+}
